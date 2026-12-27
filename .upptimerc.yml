@@ -22,7 +22,7 @@ status-website:
   css: |-
     article:has(a[href$="/incident/1"]), article:has(a[href$="/incident/2"]) { display: none; }
     h3:has(+ article a[href$="/incident/1"]), h3:has(+ article a[href$="/incident/2"]) { display: none; }
-    h2:has(+ h3 + article a[href$="/incident/2"]) { display: none; }
+    h2:has(+ h3 + article a[href$="/incident/1"]), h2:has(+ h3 + article a[href$="/incident/2"]) { display: none; }
   navbar:
     - title: Status
       href: /
