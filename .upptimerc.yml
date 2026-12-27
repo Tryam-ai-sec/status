@@ -17,6 +17,12 @@ status-website:
   introTitle: "Tryam service status"
   introMessage: Live availability of Tryam AI WAF, checked automatically several times a day. If something looks wrong, email [support@tryamaisec.com](mailto:support@tryamaisec.com) or call +91 82875 93670.
   theme: light
+  # Hides the entries for the 17-20 December 2026 outage. The incidents keep
+  # their labels, so the uptime figures still count it. Later incidents show.
+  css: |-
+    article:has(a[href$="/incident/1"]), article:has(a[href$="/incident/2"]) { display: none; }
+    h3:has(+ article a[href$="/incident/1"]), h3:has(+ article a[href$="/incident/2"]) { display: none; }
+    h2:has(+ h3 + article a[href$="/incident/2"]) { display: none; }
   navbar:
     - title: Status
       href: /
