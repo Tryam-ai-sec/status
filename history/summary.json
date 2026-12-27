@@ -5,22 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/tryamaisec.com.ico",
     "slug": "tryam-website",
     "status": "up",
-    "uptime": "93.85%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "83.53%",
-    "uptimeMonth": "92.18%",
-    "uptimeYear": "93.85%",
-    "time": 768,
-    "timeDay": 818,
-    "timeWeek": 793,
-    "timeMonth": 760,
-    "timeYear": 768,
-    "dailyMinutesDown": {
-      "2026-12-20": 482,
-      "2026-12-19": 1440,
-      "2026-12-18": 1440,
-      "2026-12-17": 65
-    }
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 770,
+    "timeDay": 801,
+    "timeWeek": 795,
+    "timeMonth": 764,
+    "timeYear": 770,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Tryam console and API",
@@ -28,22 +23,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/tryamaisec.com.ico",
     "slug": "tryam-console-and-api",
     "status": "up",
-    "uptime": "93.86%",
+    "uptime": "100.00%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "83.53%",
-    "uptimeMonth": "92.19%",
-    "uptimeYear": "93.86%",
-    "time": 717,
-    "timeDay": 749,
-    "timeWeek": 729,
-    "timeMonth": 724,
-    "timeYear": 717,
-    "dailyMinutesDown": {
-      "2026-12-20": 482,
-      "2026-12-19": 1440,
-      "2026-12-18": 1440,
-      "2026-12-17": 61
-    }
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 722,
+    "timeDay": 811,
+    "timeWeek": 747,
+    "timeMonth": 733,
+    "timeYear": 722,
+    "dailyMinutesDown": {}
   },
   {
     "name": "AISEC company website",
@@ -56,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 217,
-    "timeDay": 244,
-    "timeWeek": 282,
-    "timeMonth": 232,
-    "timeYear": 217,
+    "time": 214,
+    "timeDay": 152,
+    "timeWeek": 254,
+    "timeMonth": 230,
+    "timeYear": 214,
     "dailyMinutesDown": {}
   }
 ]
