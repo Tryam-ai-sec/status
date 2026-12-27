@@ -1,0 +1,31 @@
+# Starts the uptime check every five minutes.
+#
+# GitHub's scheduler is best effort: it ran the */5 schedule of uptime.yml only every 3 to 8 hours. This workflow
+# paces itself instead. The "pace" environment has a wait timer, so a run waits without using a runner, then starts
+# the uptime check and its own next run. The schedule below only restarts the chain if it ever breaks; the
+# concurrency group keeps it to one chain.
+name: Five-minute pace
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: five-minute-pace
+  cancel-in-progress: false
+permissions:
+  actions: write
+jobs:
+  next:
+    name: Start the uptime check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: pace
+    steps:
+      - name: Start the uptime check and the next wait
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh workflow run uptime.yml || echo "::warning::the uptime check did not start"
+          for try in 1 2 3; do gh workflow run pace.yml && exit 0; sleep 10; done
+          exit 1
