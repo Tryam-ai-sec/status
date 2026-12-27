@@ -15,7 +15,7 @@ status-website:
   favicon: https://tryamaisec.com/img/favicon.svg
   name: Tryam status
   introTitle: "Tryam service status"
-  introMessage: Live availability of Tryam AI WAF, checked every five minutes. If something looks wrong, email [support@tryamaisec.com](mailto:support@tryamaisec.com) or call +91 82875 93670.
+  introMessage: Live availability of Tryam AI WAF, checked automatically several times a day. If something looks wrong, email [support@tryamaisec.com](mailto:support@tryamaisec.com) or call +91 82875 93670.
   theme: light
   navbar:
     - title: Status
